@@ -1,0 +1,9 @@
+{"eventId":"e1","sourceApp":"chatgpt-web","sourceConversationId":"conv-a","role":"user","content":"我想做一个记录AI讨论路径的产品，应该怎么定义MVP？","timestamp":"2026-02-25T08:00:00.000Z","url":"https://chatgpt.com/c/conv-a"}
+{"eventId":"e2","sourceApp":"chatgpt-web","sourceConversationId":"conv-a","role":"assistant","content":"MVP可以先实现跨平台事件采集、路径节点切分、图谱展示。","timestamp":"2026-02-25T08:00:15.000Z","url":"https://chatgpt.com/c/conv-a"}
+{"eventId":"e3","sourceApp":"claude-web","sourceConversationId":"conv-b","role":"user","content":"我切到Claude继续问，节点切分算法可以怎么做？","timestamp":"2026-02-25T08:03:00.000Z","url":"https://claude.ai/chat/conv-b"}
+{"eventId":"e4","sourceApp":"claude-web","sourceConversationId":"conv-b","role":"assistant","content":"先用关键词重叠和时间窗口做规则切分，后续再引入语义模型。","timestamp":"2026-02-25T08:03:20.000Z","url":"https://claude.ai/chat/conv-b"}
+{"eventId":"e5","sourceApp":"gemini-web","sourceConversationId":"conv-c","role":"user","content":"继续上个问题，如何识别回到之前节点？","timestamp":"2026-02-25T08:05:00.000Z","url":"https://gemini.google.com/app/conv-c"}
+{"eventId":"e6","sourceApp":"gemini-web","sourceConversationId":"conv-c","role":"assistant","content":"可以识别回到、继续之前等词，并结合最近节点相似度。","timestamp":"2026-02-25T08:05:22.000Z","url":"https://gemini.google.com/app/conv-c"}
+{"eventId":"e7","sourceApp":"chatgpt-web","sourceConversationId":"conv-a","role":"user","content":"回到刚才MVP范围，我还需要云同步和隐私保护。","timestamp":"2026-02-25T08:08:00.000Z","url":"https://chatgpt.com/c/conv-a"}
+{"eventId":"e8","sourceApp":"chatgpt-web","sourceConversationId":"conv-a","role":"assistant","content":"建议默认脱敏、本地加密缓存、服务端分区存储。","timestamp":"2026-02-25T08:08:20.000Z","url":"https://chatgpt.com/c/conv-a"}
+

@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-02-26T05:39:15.109Z",
+  "nodeCount": 2,
+  "edgeCount": 3,
+  "nodes": [
+    {
+      "nodeId": "node_1",
+      "title": "我想做一个记录AI讨论路径的产品，应该怎么定义MVP？",
+      "sourceApp": "chatgpt-web",
+      "startAt": "2026-02-25T08:00:00.000Z",
+      "endAt": "2026-02-25T08:08:20.000Z",
+      "eventIds": [
+        "e1",
+        "e2",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ],
+      "summary": {
+        "question": "回到刚才MVP范围，我还需要云同步和隐私保护。",
+        "answer": "建议默认脱敏、本地加密缓存、服务端分区存储。",
+        "highlights": [
+          "回到刚才MVP范围，我还需要云同步和隐私保护。",
+          "建议默认脱敏、本地加密缓存、服务端分区存储。"
+        ]
+      },
+      "searchableText": "我想做一个记录AI讨论路径的产品，应该怎么定义MVP？ 回到刚才MVP范围，我还需要云同步和隐私保护。 建议默认脱敏、本地加密缓存、服务端分区存储。 我想做一个记录AI讨论路径的产品，应该怎么定义MVP？ MVP可以先实现跨平台事件采集、路径节点切分、图谱展示。 继续上个问题，如何识别回到之前节点？ 可以识别回到、继续之前等词，并结合最近节点相似度。 回到刚才MVP范围，我还需要云同步和隐私保护。 建议默认脱敏、本地加密缓存、服务端分区存储。",
+      "eventCount": 6
+    },
+    {
+      "nodeId": "node_2",
+      "title": "我切到Claude继续问，节点切分算法可以怎么做？",
+      "sourceApp": "claude-web",
+      "startAt": "2026-02-25T08:03:00.000Z",
+      "endAt": "2026-02-25T08:03:20.000Z",
+      "eventIds": [
+        "e3",
+        "e4"
+      ],
+      "summary": {
+        "question": "我切到Claude继续问，节点切分算法可以怎么做？",
+        "answer": "先用关键词重叠和时间窗口做规则切分，后续再引入语义模型。",
+        "highlights": [
+          "我切到Claude继续问，节点切分算法可以怎么做？",
+          "先用关键词重叠和时间窗口做规则切分，后续再引入语义模型。"
+        ]
+      },
+      "searchableText": "我切到Claude继续问，节点切分算法可以怎么做？ 我切到Claude继续问，节点切分算法可以怎么做？ 先用关键词重叠和时间窗口做规则切分，后续再引入语义模型。 我切到Claude继续问，节点切分算法可以怎么做？ 先用关键词重叠和时间窗口做规则切分，后续再引入语义模型。",
+      "eventCount": 2
+    }
+  ],
+  "edges": [
+    {
+      "fromNodeId": "node_1",
+      "toNodeId": "node_2",
+      "edgeType": "jump",
+      "confidence": 0.75,
+      "triggerEventId": "e3"
+    },
+    {
+      "fromNodeId": "node_2",
+      "toNodeId": "node_1",
+      "edgeType": "backtrack",
+      "confidence": 0.8,
+      "triggerEventId": "e5"
+    },
+    {
+      "fromNodeId": "node_1",
+      "toNodeId": "node_1",
+      "edgeType": "backtrack",
+      "confidence": 0.8,
+      "triggerEventId": "e7"
+    }
+  ]
+}

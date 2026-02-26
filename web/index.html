@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 思考路径网状图</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 1fr 360px;
+        height: 100vh;
+      }
+      #canvasWrap {
+        position: relative;
+        overflow: auto;
+      }
+      #graph {
+        width: 100%;
+        height: 100%;
+      }
+      .panel {
+        border-left: 1px solid #1e293b;
+        padding: 16px;
+        background: #111827;
+      }
+      .small {
+        color: #94a3b8;
+        font-size: 12px;
+      }
+      .nodeCard {
+        margin-top: 10px;
+        padding: 10px;
+        border: 1px solid #334155;
+        border-radius: 10px;
+        background: #0b1220;
+      }
+      .queryInput {
+        width: 100%;
+        box-sizing: border-box;
+        background: #020617;
+        color: #e2e8f0;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 10px;
+        margin-top: 8px;
+      }
+      .btn {
+        margin-top: 8px;
+        width: 100%;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        background: #1e293b;
+        color: #e2e8f0;
+        padding: 9px 10px;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: #334155;
+      }
+      code {
+        color: #93c5fd;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="layout">
+      <div id="canvasWrap">
+        <svg id="graph" viewBox="0 0 1200 900"></svg>
+      </div>
+      <aside class="panel">
+        <h3>思考路径</h3>
+        <div class="small">点击节点查看摘要与来源</div>
+        <div class="nodeCard">
+          <div><b>相似问题召回</b></div>
+          <textarea id="queryInput" class="queryInput" rows="4" placeholder="输入你当前的新问题，系统会召回历史相似路径"></textarea>
+          <button id="recallBtn" class="btn">召回历史路径</button>
+          <div id="recallResult" class="small" style="margin-top:8px;">尚未召回</div>
+        </div>
+        <div id="stats" class="nodeCard">加载中...</div>
+        <div id="detail" class="nodeCard">请选择一个节点</div>
+      </aside>
+    </div>
+    <script src="./viewer.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,22 @@
+{
+  "name": "cursor-thought-path",
+  "displayName": "Thought Path Visualizer",
+  "description": "Visualize AI chat thought nodes in Cursor.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onCommand:thoughtPath.openPanel"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "thoughtPath.openPanel",
+        "title": "Thought Path: Open Visualizer"
+      }
+    ]
+  }
+}
+

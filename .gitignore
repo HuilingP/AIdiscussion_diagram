@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+
+# Runtime/generated data
+data/
+*.log
+
+# Local package artifacts
+*.vsix
+
